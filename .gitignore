@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.test
+.env*.local
+
+# Editor and OS-specific files
+.vscode/
+.idea/
